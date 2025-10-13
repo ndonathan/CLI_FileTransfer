@@ -1,6 +1,6 @@
 module github.com/ndonathan/CLI_FileTransfer
 
-go 1.20
+go 1.24.0
 
 require (
 	github.com/Azure/azure-storage-blob-go v0.15.0 // New dependency
@@ -9,7 +9,7 @@ require (
 	github.com/mattn/go-sqlite3 v1.14.24
 	github.com/pkg/sftp v1.13.7
 	github.com/spf13/viper v1.15.0
-	golang.org/x/crypto v0.28.0
+	golang.org/x/crypto v0.43.0
 )
 
 require github.com/charmbracelet/bubbles v0.20.0
@@ -44,10 +44,10 @@ require (
 	github.com/spf13/jwalterweatherman v1.1.0 // indirect
 	github.com/spf13/pflag v1.0.5 // indirect
 	github.com/subosito/gotenv v1.4.2 // indirect
-	golang.org/x/net v0.23.0 // indirect
-	golang.org/x/sync v0.8.0 // indirect
-	golang.org/x/sys v0.26.0 // indirect
-	golang.org/x/text v0.19.0 // indirect
+	golang.org/x/net v0.45.0 // indirect
+	golang.org/x/sync v0.17.0 // indirect
+	golang.org/x/sys v0.37.0 // indirect
+	golang.org/x/text v0.30.0 // indirect
 	gopkg.in/ini.v1 v1.67.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
